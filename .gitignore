@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+
+# Testing & linting
+.pytest_cache/
+.ruff_cache/
+.coverage
+
+# Blender & pipeline artifacts
+*.blend1
+*.blend2
+renders/
+pipeline_state.json
+render_manifest.json

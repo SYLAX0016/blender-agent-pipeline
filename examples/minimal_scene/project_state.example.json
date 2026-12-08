@@ -1,0 +1,27 @@
+{
+  "stage": "RENDERED",
+  "history": [
+    {
+      "from_stage": "DRAFT",
+      "to_stage": "BLOCKOUT_APPROVED",
+      "approved_by": "human",
+      "approved_at": "2026-01-15T10:00:00Z",
+      "preview_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "from_stage": "BLOCKOUT_APPROVED",
+      "to_stage": "MATERIALS_APPROVED",
+      "approved_by": "cli",
+      "approved_at": "2026-01-15T10:05:00Z",
+      "preview_sha256": "2c26b46b68ffc68ff99b453c1d30413413422d706483bfa0f98a5e886266e7ae"
+    },
+    {
+      "from_stage": "MATERIALS_APPROVED",
+      "to_stage": "RENDERED",
+      "approved_by": "runner",
+      "approved_at": "2026-01-15T10:06:30Z",
+      "preview_sha256": "4b227777d4dd1fc61c6f884f48641d02b4d121d3fd328cb08b5531fcacdabf8a"
+    }
+  ],
+  "updated_at": "2026-01-15T10:06:30Z"
+}
